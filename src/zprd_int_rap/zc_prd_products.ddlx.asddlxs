@@ -1,0 +1,52 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'ProductID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Title'
+annotate view ZC_PRD_PRODUCTS with
+{
+  @UI.lineItem: [
+    { position: 10, label: 'Product ID' },
+    {
+      type: #FOR_ACTION,
+      dataAction: 'refreshproducts',   
+      label: 'Refresh Products',
+      position: 20,
+      invocationGrouping: #CHANGE_SET
+    }
+  ]
+  ProductID;
+
+  @UI.lineItem:        [ { position: 30 } ]
+  @UI.identification:  [ { position: 30 } ]
+  @UI.selectionField:  [ { position: 30 } ]
+  Title;
+
+  @UI.lineItem:        [ { position: 40 } ]
+  @UI.identification:  [ { position: 40 } ]
+  Price;
+
+  @UI.lineItem:        [ { position: 50 } ]
+  @UI.identification:  [ { position: 50 } ]
+  CurrencyCode;
+
+  @UI.lineItem:        [ { position: 60 } ]
+  @UI.identification:  [ { position: 60 } ]
+  @UI.selectionField:  [ { position: 60 } ]
+  Category;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  LastChangedBy;
+
+  @UI.hidden: true
+  LastChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+}

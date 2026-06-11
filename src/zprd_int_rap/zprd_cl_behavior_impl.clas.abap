@@ -1,0 +1,5 @@
+CLASS zprd_cl_behavior_impl DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zr_prd_products.
+ENDCLASS.
+
+CLASS zprd_cl_behavior_impl IMPLEMENTATION.
+ENDCLASS.

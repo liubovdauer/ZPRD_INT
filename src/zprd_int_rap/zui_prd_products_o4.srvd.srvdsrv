@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_PRD_PRODUCTS'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_PRD_PRODUCTS'
+  }
+}
+define service ZUI_PRD_PRODUCTS_O4 provider contracts odata_v4_ui {
+  expose ZC_PRD_PRODUCTS as Products;
+}

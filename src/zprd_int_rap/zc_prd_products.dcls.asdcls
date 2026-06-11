@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_PRD_PRODUCTS'
+@MappingRole: true
+define role ZC_PRD_PRODUCTS {
+  grant select on ZC_PRD_PRODUCTS
+  where INHERITING CONDITIONS FROM ENTITY ZR_PRD_PRODUCTS REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,21 @@
+unmanaged implementation in class zprd_cl_behavior_impl unique;
+//strict ( 1 );
+define behavior for ZR_PRD_PRODUCTS alias Products
+//authorization master ( instance )
+
+//lock master
+{
+  // Standard CRUD
+  create ( authorization : global ) ;
+  update  ;
+  delete  ;
+
+  // Felder die nicht manuell gepflegt werden
+  field ( readonly ) ProductID;
+  field ( readonly ) CreatedBy, CreatedAt, LastChangedBy, LastChangedAt, LocalLastChangedAt;
+
+  // Action: Daten von API laden (Non-standard)
+  action refreshproducts ;
+
+
+}
